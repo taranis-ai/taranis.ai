@@ -43,9 +43,15 @@ HUGO_MODULE_REPLACEMENTS="github.com/taranis-ai/taranis-ai -> $(realpath ../tara
 Docs changes merged to `master` in the application repository trigger the
 GitHub Pages deployment of this site.
 
-Conference talks and publications are listed in `content/en/media/index.html`.
-Store slide PDFs in `static/` and link them from the media page. Run
-`./htmltest.sh` after updating the page to check the site and its links.
+### Media
+
+Edit `content/en/media/index.html` to add talks or publications. Store slide
+PDFs in `static/`. For each paper, add a `media/publication` shortcode under
+`#publications`, newest publication year first. Put the conference year in
+`venue` and the summary between the shortcode tags.
+
+Run `./htmltest.sh` to check the site and its internal links. Check external
+paper links separately.
 
 ## Deploy
 
