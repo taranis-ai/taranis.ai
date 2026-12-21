@@ -1,0 +1,16 @@
+// Keep the site's palette and typography after Docsy switched to Bootstrap defaults.
+$primary: #30638e;
+$secondary: #ffa630;
+$success: #3772ff;
+$info: #c0e0de;
+$warning: #ed6a5a;
+$danger: #ed6a5a;
+$light: #d3f3ee;
+$dark: #403f4c;
+$link-color: $blue;
+$link-shade-percentage: 30%;
+$code-color: shade-color($secondary, 40%);
+$enable-gradients: true;
+$enable-shadows: true;
+$td-enable-google-fonts: true;
+$td-navbar-bg-color: rgba(var(--bs-primary-rgb), var(--bs-bg-opacity));
